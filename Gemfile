@@ -50,6 +50,6 @@ end
 gem "bcrypt", "~> 3.1"
 gem "rack-attack", "~> 6.8"
 
-gem "webmock", "~> 3.40", group: :test
+gem "webmock", "~> 4.0", group: :test
 
 gem "rackup", "~> 2.3", groups: [ :development, :test ]
